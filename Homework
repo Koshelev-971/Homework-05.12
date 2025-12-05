@@ -8,3 +8,11 @@ def second():
 list_2 = i for i in range(1,101)
 b = ["FuzzBuzz" if i % 3 == 0 and i % 5 == 0 else "Fizz" if i % 3 == 0 else "Buzz" if i % 5 == 0 for I in list_2]
 print(b)
+print("3 задание")
+def third():
+list_3 = i for i in range(1,21)
+a = [i if i > 10 else 0 for i in list_3]
+print("4 задание")
+def fourth():
+list_4 = i for i in range(1,21)
+a = [i if i > 10 else 0 for i in list_3]
