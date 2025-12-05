@@ -3,16 +3,46 @@ def first():
 list_1 = i for i in range(1,11)
 a = ["чётное" if i % 2 == 0 else "нечётное" for i in list_1]
 print(a)
+
 print("2 задание")
 def second():
 list_2 = i for i in range(1,101)
 b = ["FuzzBuzz" if i % 3 == 0 and i % 5 == 0 else "Fizz" if i % 3 == 0 else "Buzz" if i % 5 == 0 for I in list_2]
 print(b)
+
 print("3 задание")
 def third():
 list_3 = i for i in range(1,21)
-a = [i if i > 10 else 0 for i in list_3]
+c = [i if i > 10 else 0 for i in list_3]
+print(c)
+
 print("4 задание")
 def fourth():
-list_4 = i for i in range(1,21)
-a = [i if i > 10 else 0 for i in list_3]
+list_4 = i for i in range(1,10)
+d = {i: ("Even" if i % 2 == 0 else "Odd") for i in list_4}
+print(d)
+
+print("5 задание")
+def fifth(list):
+e = [len(i) if len(i) <= 5 else 5 for i in list]
+print(e)
+
+print("6 задание")
+def sixth(list):
+f = [i if i > 0 else 0 for i in list]
+print(f)
+
+print("7 задание")
+def seventh(list):
+g = [i**2 if i > 0 else 0 for i in list]
+print(g)
+
+print("8 задание")
+def eighth(list):
+h = [i**2 if i % 2 == 0 else i**3 for i in list]
+print(h)
+
+print("9 задание")
+def ninth(list):
+i = ["High" if i > 50 else "Medium" if i < 50 and i > 25 else "Low" for i in list]
+print(i)
